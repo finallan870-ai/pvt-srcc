@@ -12,8 +12,5 @@ redis>=5.0.0
 playwright-stealth
 playwright
 requests
-cryptography
-fastapi
-uvicorn
-requests
 httpx
+cryptography
