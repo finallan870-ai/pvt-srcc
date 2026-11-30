@@ -13,3 +13,5 @@ playwright-stealth
 playwright
 requests
 cryptography
+fastapi
+uvicorn
